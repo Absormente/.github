@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Absormente/.github/main/assets/logo.png" alt="Absormente" width="440">
+</p>
+
 <h1 align="center">Absormente</h1>
 
 <p align="center">
